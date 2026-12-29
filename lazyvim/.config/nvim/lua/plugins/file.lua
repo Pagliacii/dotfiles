@@ -107,17 +107,6 @@ return {
   },
 
   {
-    "LinArcX/telescope-changes.nvim",
-    dependencies = { "nvim-telescope/telescope.nvim" },
-    config = function()
-      require("telescope").load_extension("changes")
-    end,
-    keys = {
-      { "<leader>tc", "<cmd>Telescope changes<cr>", desc = "Changes", noremap = true },
-    },
-  },
-
-  {
     "LintaoAmons/scratch.nvim",
     cmd = {
       "Scratch",

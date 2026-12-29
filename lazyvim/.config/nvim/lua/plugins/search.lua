@@ -89,17 +89,6 @@ return {
   },
 
   {
-    "LinArcX/telescope-env.nvim",
-    dependencies = { "nvim-telescope/telescope.nvim" },
-    config = function()
-      require("telescope").load_extension("env")
-    end,
-    keys = {
-      { "<leader>tv", "<cmd>Telescope env<cr>", desc = "Env variables", noremap = true },
-    },
-  },
-
-  {
     "AckslD/nvim-neoclip.lua",
     dependencies = {
       "nvim-telescope/telescope.nvim",

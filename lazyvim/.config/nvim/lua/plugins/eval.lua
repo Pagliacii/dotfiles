@@ -2,6 +2,7 @@ return {
   {
     "m00qek/baleia.nvim",
     version = "*",
+    submodules = false,
     config = function()
       vim.g.baleia = require("baleia").setup({})
       vim.g.conjure_baleia = require("baleia").setup({ line_starts_at = 3 })

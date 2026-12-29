@@ -60,31 +60,34 @@ return {
   {
     "petertriho/nvim-scrollbar",
     dependencies = {
-      "kevinhwang91/nvim-hlslens",
       "lewis6991/gitsigns.nvim",
     },
     event = "BufReadPost",
     opts = {
-      handlers = {
+      providers = {
         gitsigns = true,
         search = true,
       },
-      excluded_filetypes = {
-        "alpha",
-        "cmp_docs",
-        "cmp_menu",
-        "dashboard",
-        "neo-tree",
-        "lazy",
-        "mason",
-        "noice",
-        "prompt",
-        "TelescopePrompt",
-        "notify",
-        "snacks_dashboard",
+      exclude = {
+        filetypes = {
+          alpha = true,
+          cmp_docs = true,
+          cmp_menu = true,
+          dashboard = true,
+          ["neo-tree"] = true,
+          lazy = true,
+          mason = true,
+          noice = true,
+          prompt = true,
+          TelescopePrompt = true,
+          notify = true,
+          snacks_dashboard = true,
+        },
       },
-      hide_if_all_visible = true,
-      show_in_active_only = true,
+      scrollbar = {
+        hide_if_all_visible = true,
+        visibility = "active",
+      },
     },
   },
 

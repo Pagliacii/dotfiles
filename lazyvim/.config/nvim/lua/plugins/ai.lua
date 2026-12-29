@@ -435,6 +435,8 @@ return {
     dependencies = {
       "nvim-lua/plenary.nvim",
       "MunifTanjim/nui.nvim",
+      "ColinKennedy/mega.cmdparse",
+      "ColinKennedy/mega.logging",
       "folke/snacks.nvim", -- for input provider snacks
       "nvim-mini/mini.icons",
       "zbirenbaum/copilot.lua", -- for providers="copilot"
